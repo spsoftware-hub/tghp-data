@@ -1,4 +1,7 @@
 {
-  "version": "1.3.2",
-  "download_url": "https://github.com/spsoftware-hub/tghp-data/releases/latest/download/TGHP-Setup.exe"
+  "version": "1.3.3",
+  "download_url": "https://github.com/spsoftware-hub/tghp-data/releases/latest/download/TGHP-Setup.exe",
+  "sha256": "34750c3fa4797cc842f74c68586f12d96d537e18187b4741be8c7cd22319dcae",
+  "size": 35125760,
+  "signature": "0f2412f7e71b90bfcdfa691d4095d605665de9fc29f1d8737e336e12ef2064025a4f7a88dba317ba0626c84f23cac6310f2af645f56f839294e92c0515877107"
 }
